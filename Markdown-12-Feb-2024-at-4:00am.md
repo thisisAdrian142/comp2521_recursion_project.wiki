@@ -5,3 +5,9 @@
 | Task  | Allocated To | Target Date |
 | ------ | ------ | ------ |
 | Parralax effect CSS (Codehal)      |    Adrian    | Mon 12 feb       |
+
+
+** Resources **
+* The youtube video: https://www.youtube.com/watch?v=kmM6mqvnxcs&t=621s
+
+* The image folder: https://www.freepik.com/user/collection?name=parallax&id=6449030#from_element=collections
