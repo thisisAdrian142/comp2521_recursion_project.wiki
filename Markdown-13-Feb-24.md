@@ -10,9 +10,9 @@
 Colour palette might be slightly different due to different parallax images -> research again.
 
 **Tasks**
-| Task  | Tech | Allocated To | Target Date |
-| ------ | | ------ | ------ | ------ |
-| Regrouping the shadows      | Figma |  Adrian    | Mon 12 feb       |
-| Logical code for the factorial     | Javascript|    Adrian    | Mon 12 feb       |
+| Task  | Tech | Allocated to | Target Date |
+| ------ | ------ | ------ | ------ |
+| Regrouping the layers       |    Figma    | Adrian       | Tue 13 Feb |
+| Recursion core logical implementation       |    Js    |    Adrian    | Tue 13 Feb |
 
 
