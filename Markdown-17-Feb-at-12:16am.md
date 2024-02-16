@@ -4,6 +4,7 @@
 # Problems: 
 - Needs to regroup the vectors: cloud + background since too much details at the moment on the page.
 - Needs to regroup the vectors: trees + trees1 since too much details at the moment on the page.
+-> There's no need for trees1
 
 # Tasks need to be done before building the web application
 - Delete the cloud image in the folder
