@@ -1,10 +1,14 @@
-# Tasks finished:
--
+# ✅ Tasks finished:
+- ...
+- ...
 
-# Tasks need to be done before building the web application
--
+# 🤔 Problems: 
+- ...
+- ...
 
-Colour palette might be slightly different due to different parallax images -> research again.
+# 📌 Tasks need to be done before building the web application
+- ...
+- ...
 
 **Tasks**
 | Task  | Tech | Allocated to | Target Date |
